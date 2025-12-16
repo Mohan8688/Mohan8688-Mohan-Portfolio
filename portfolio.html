@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohan Vinay Suragani | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --neon-blue: #00e5ff;
+            --dark-bg: #0a0f1c;
+            --card-bg: #11182b;
+            --text-light: #e0e0e0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: radial-gradient(circle at top, #0f1c3f, #050814);
+            color: var(--text-light);
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 15px;
+            background: linear-gradient(145deg, #0d1b3d, #050814);
+            box-shadow: 0 0 25px rgba(0, 229, 255, 0.35);
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.2rem;
+            color: var(--neon-blue);
+            margin-bottom: 10px;
+            text-shadow: 0 0 12px var(--neon-blue);
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .profile-pic {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid var(--neon-blue);
+            box-shadow: 0 0 20px var(--neon-blue);
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 229, 255, 0.2);
+            box-shadow: 0 0 18px rgba(0, 229, 255, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 28px rgba(0, 229, 255, 0.4);
+        }
+
+        h2 {
+            color: var(--neon-blue);
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+            text-shadow: 0 0 8px var(--neon-blue);
+        }
+
+        h3 {
+            margin-top: 15px;
+            margin-bottom: 8px;
+            color: #9befff;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            margin-top: 8px;
+            color: var(--neon-blue);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-links a:hover {
+            text-shadow: 0 0 10px var(--neon-blue);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 12px;
+            }
+
+            header {
+                padding: 30px 15px;
+            }
+
+            header p {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="Mohan Profile.png" alt="Mohan Vinay Suragani" class="profile-pic">
+    <h1>Mohan Vinay Suragani</h1>
+    <p>Python Developer | Web Developer | Django Enthusiast</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am an enthusiastic Python Developer with a passion for turning ideas into functional web applications. With a strong foundation in Python, Django, HTML, CSS, JavaScript, and MySQL, I enjoy building meaningful software solutions that solve real-world problems. I am highly motivated to grow as a developer through continuous learning and hands-on experience.</p>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <ul>
+        <li><strong>MCA</strong>, RVR & JC College of Engineering – 7.33 GPA (2022–2024)</li>
+        <li><strong>B.Sc (MPCs)</strong>, ABR Government Degree College – 7.1 GPA (2018–2021)</li>
+        <li><strong>Intermediate (MPC)</strong>, Narayana Junior College – 799 marks</li>
+        <li><strong>SSC</strong>, Bhashyam High School – 8.0 GPA</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <h3>School Management System</h3>
+    <p>Django-based full‑stack application for managing students, faculty, and courses.</p>
+    <ul>
+        <li>Authentication & role-based access</li>
+        <li>Attendance & student management</li>
+        <li>Admin dashboard with CRUD operations</li>
+    </ul>
+
+    <h3>Resume Builder</h3>
+    <p>Web app to create and download professional resumes in PDF format.</p>
+    <ul>
+        <li>PDF download with clean layout</li>
+        <li>Live portfolio-style preview</li>
+        <li>Reusable templates for easy customization</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>Python, JavaScript, HTML, CSS, SQL</li>
+        <li>Django, MySQL, Git</li>
+        <li>Problem Solving, Teamwork, Time Management</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="contact-links">
+        <p>Email: <a href="mailto:smohanvinay@gmail.com">smohanvinay@gmail.com</a>/p>
+        <p>Phone: <a href="tel:+918688455538">+91 86884 55538</a></p>
+        <p>Location: Hyderabad, India</p>
+        <a href="https://www.linkedin.com/in/mohan-vinay-suragani-4248872a1">LinkedIn Profile</a>
+    </div>
+</section>
+
+</body>
+</html>
